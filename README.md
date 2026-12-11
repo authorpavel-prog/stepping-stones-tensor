@@ -16,6 +16,7 @@ A ground-up native **Kotlin + OpenGL ES 3.2 (EGL14) + Jetpack Compose** rewrite 
   - Exact cascading unlock jump (`1.7 s`) and balancing sway (`5.7 s`), weighted `ABSOLUTE` gyro inertia, and straight `0°` profile framing on Home Page 0.
   - Always-on anti-clipping framing guard so stone stacks never drift off-screen over days/weeks.
 - **Material 3 Settings UI (isolated `:settings` process):**
+  - Automatic **Light & Dark theme** switching for both the 3D wallpaper and the Settings UI following the system theme.
   - 4 curated palettes (*Graphite*, *Warm Clay*, *Sage*, *Slate*) with real-time **Monet / Material You** system color extraction (`WallpaperColors` + `HINT_SUPPORTS_DARK_THEME`).
   - Choice of *Balanced* or *Original Pixel 5* proportions, selectable MSAA (`Optimal 0x` / `2x` / `4x`), tilt sensitivity slider, manual stone shuffle, and collapsible GPU/VRAM telemetry.
   - Google Material 3 Expressive adaptive icon with Light & Dark **Minimal** monochrome support.
@@ -23,17 +24,16 @@ A ground-up native **Kotlin + OpenGL ES 3.2 (EGL14) + Jetpack Compose** rewrite 
 ### Preview
 
 <p align="center">
-  <img src="docs/images/wallpaper_dark.jpg" alt="Stepping Stones Live Wallpaper — Dark Theme" width="260" />
+  <img src="docs/images/wallpaper_dark.jpg" alt="Stepping Stones Live Wallpaper — Dark Theme" width="220" />
   &nbsp;&nbsp;
-  <img src="docs/images/wallpaper_light.jpg" alt="Stepping Stones Live Wallpaper — Light Theme" width="260" />
+  <img src="docs/images/wallpaper_light.jpg" alt="Stepping Stones Live Wallpaper — Light Theme" width="220" />
+  &nbsp;&nbsp;
+  <img src="docs/images/settings_top.png" alt="Settings UI" width="220" />
 </p>
 <p align="center">
-  <img src="docs/images/settings_top.png" alt="Settings Top" width="260" />
+  <img src="docs/images/settings_bottom.png" alt="Settings Controls & Telemetry" width="220" />
   &nbsp;&nbsp;
-  <img src="docs/images/settings_bottom.png" alt="Settings Controls" width="260" />
-</p>
-<p align="center">
-  <img src="docs/images/icon_preview.png" alt="Stepping Stones Adaptive and Minimal Icons" width="540" />
+  <img src="docs/images/icon_preview.png" alt="Stepping Stones Adaptive and Minimal Icons" width="460" />
 </p>
 
 ### Installation & Compatibility
@@ -56,7 +56,7 @@ A ground-up native **Kotlin + OpenGL ES 3.2 (EGL14) + Jetpack Compose** rewrite 
 - **Аутентичный вид и физика Pixel 5:** оригинальные 2K-текстуры и 3D-меши без потери деталей, точный каскадный прыжок (`1.7 с`) и покачивание (`5.7 с`) при разблокировке, естественная инерция гироскопа, прямой профиль `0°` на первом экране и плавное освещение без полос на OLED.
 - **Защита от разрастания башни:** всегда включённый контроль кадрирования — камни не уходят за края экрана со временем, плюс выбор между сбалансированными и оригинальными пропорциями.
 - **Удобные настройки без нагрузки на обои:** 4 фирменные палитры (*Графит*, *Тёплая глина*, *Шалфей*, *Сланец*), смена камня вручную, выбор MSAA (`0x / 2x / 4x`) с подсказками по памяти и чувствительность наклона — UI изолирован в процессе `:settings`.
-- **Интеграция с Android 13–18:** автоматическая передача палитры Monet в систему, светлая/тёмная темы, адаптивный значок (включая светлый и тёмный варианты для схемы *Minimal*) и совместимость со всеми Pixel 6–11 на Tensor (Mali и PowerVR / ANGLE Vulkan).
+- **Интеграция с Android 13–18:** автоматическая смена светлой и тёмной темы для самих 3D-обоев и интерфейса настроек, динамическая передача палитры Monet в систему, адаптивный значок (включая светлый и тёмный варианты для схемы *Minimal*) и совместимость со всеми Pixel 6–11 на Tensor (Mali и PowerVR / ANGLE Vulkan).
 
 ---
 
