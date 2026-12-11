@@ -23,12 +23,17 @@ A ground-up native **Kotlin + OpenGL ES 3.2 (EGL14) + Jetpack Compose** rewrite 
 ### Preview
 
 <p align="center">
-  <img src="docs/images/icon_preview.png" alt="Stepping Stones Adaptive and Minimal Icons" width="640" />
+  <img src="docs/images/wallpaper_dark.jpg" alt="Stepping Stones Live Wallpaper — Dark Theme" width="260" />
+  &nbsp;&nbsp;
+  <img src="docs/images/wallpaper_light.jpg" alt="Stepping Stones Live Wallpaper — Light Theme" width="260" />
 </p>
 <p align="center">
-  <img src="docs/images/settings_top.png" alt="Settings Top" width="280" />
+  <img src="docs/images/settings_top.png" alt="Settings Top" width="260" />
   &nbsp;&nbsp;
-  <img src="docs/images/settings_bottom.png" alt="Settings Controls" width="280" />
+  <img src="docs/images/settings_bottom.png" alt="Settings Controls" width="260" />
+</p>
+<p align="center">
+  <img src="docs/images/icon_preview.png" alt="Stepping Stones Adaptive and Minimal Icons" width="540" />
 </p>
 
 ### Installation & Compatibility
